@@ -1,2 +1,2 @@
-Welcome to the HumanCaptcha wiki!
+**Welcome to the HumanCaptcha wiki!**
 Testing Webhook
